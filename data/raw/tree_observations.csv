@@ -1,0 +1,4 @@
+tree_id,survey_date,common_name,scientific_name,health_status,height_m,canopy_diameter_m,latitude,longitude,notes,observer,source_type
+T001,2026-12-20,Neem,Azadirachta indica,healthy,5.2,3.4,12.9716,77.5946,Healthy sample tree,Student,manual
+T002,2026-12-20,Banyan,Ficus benghalensis,moderate,8.5,6.2,12.9720,77.5950,Some leaf damage,Student,manual
+T003,2026-12-20,Peepal,Ficus religiosa,poor,4.1,2.5,120,77.5960,Invalid latitude example,Student,manual

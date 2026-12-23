@@ -1,0 +1,28 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecowatch"
+version = "0.1.0"
+description = "Ecological monitoring, GIS analysis, and MCP-powered data assistant"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.69.0",
+    "pandas>=3.1.2",
+    "geopandas>=1.2.1",
+    "mcp>=1.30.0",
+    "ollama>=0.6.5"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

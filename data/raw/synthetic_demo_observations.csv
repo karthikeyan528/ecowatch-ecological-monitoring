@@ -1,0 +1,21 @@
+tree_id,survey_date,common_name,scientific_name,health_status,height_m,canopy_diameter_m,latitude,longitude,notes,observer,source_type
+T004,2026-12-21,Mango,Mangifera indica,healthy,6.4,5.1,12.9730,77.5960,Healthy foliage and canopy,Demo Observer,synthetic_demo
+T005,2026-12-21,Coconut,Cocos nucifera,moderate,9.2,3.0,12.9740,77.5970,Some dry fronds observed,Demo Observer,synthetic_demo
+T006,2026-12-21,Arjun,Terminalia arjuna,healthy,7.8,4.6,12.9750,77.5980,Healthy sample observation,Demo Observer,synthetic_demo
+T007,2026-12-21,Gulmohar,Delonix regia,poor,4.3,3.2,12.9760,77.5990,Sparse foliage in sample record,Demo Observer,synthetic_demo
+T008,2026-12-21,Jamun,Syzygium cumini,healthy,8.1,5.8,12.9700,77.5930,Healthy canopy condition,Demo Observer,synthetic_demo
+T009,2026-12-21,Tamarind,Tamarindus indica,moderate,5.7,4.0,12.9690,77.5920,Minor leaf damage recorded,Demo Observer,synthetic_demo
+T010,2026-12-21,Rain Tree,Samanea saman,healthy,11.5,8.2,12.9680,77.5910,Large canopy sample,Demo Observer,synthetic_demo
+T011,2026-12-21,Ashoka,Polyalthia longifolia,healthy,6.0,2.1,12.9770,77.5900,Healthy sample observation,Demo Observer,synthetic_demo
+T012,2026-12-22,Indian Almond,Terminalia catappa,moderate,5.1,4.3,12.9780,77.5910,Some leaf discoloration recorded,Demo Observer,synthetic_demo
+T013,2026-12-22,Neem,Azadirachta indica,healthy,7.2,5.0,12.9790,77.5920,Healthy foliage,Demo Observer,synthetic_demo
+T014,2026-12-22,Banyan,Ficus benghalensis,poor,10.3,7.4,12.9800,77.5930,Reduced foliage in sample record,Demo Observer,synthetic_demo
+T015,2026-12-22,Peepal,Ficus religiosa,healthy,6.8,4.7,12.9810,77.5940,Healthy sample observation,Demo Observer,synthetic_demo
+T016,2026-12-22,Mango,Mangifera indica,moderate,4.9,3.8,12.9820,77.5950,Minor canopy damage recorded,Demo Observer,synthetic_demo
+T017,2026-12-22,Coconut,Cocos nucifera,healthy,10.1,3.2,12.9830,77.5960,Healthy sample observation,Demo Observer,synthetic_demo
+T018,2026-12-22,Jamun,Syzygium cumini,poor,3.9,2.8,12.9840,77.5970,Sparse canopy in sample record,Demo Observer,synthetic_demo
+T019,2026-12-23,Tamarind,Tamarindus indica,healthy,8.6,6.3,12.9850,77.5980,Healthy mature sample tree,Demo Observer,synthetic_demo
+T020,2026-12-23,Rain Tree,Samanea saman,moderate,12.2,9.1,12.9860,77.5990,Some branch damage recorded,Demo Observer,synthetic_demo
+T021,2026-12-23,Arjun,Terminalia arjuna,unknown,3.5,2.4,12.9870,77.6000,Health status not assessed,Demo Observer,synthetic_demo
+T022,2026-12-23,Gulmohar,Delonix regia,healthy,7.4,5.5,12.9880,77.6010,Healthy foliage and canopy,Demo Observer,synthetic_demo
+T023,2026-12-23,Ashoka,Polyalthia longifolia,moderate,5.8,2.7,12.9890,77.6020,Some leaf discoloration recorded,Demo Observer,synthetic_demo
