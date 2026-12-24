@@ -3,7 +3,8 @@ import sqlite3
 from pathlib import Path
 
 
-DB_PATH = Path("database/ecowatch.sqlite")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DB_PATH = PROJECT_ROOT / "database" / "ecowatch.sqlite"
 
 
 def get_connection():

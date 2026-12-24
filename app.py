@@ -1,5 +1,6 @@
 
 import sqlite3
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -11,6 +12,11 @@ import streamlit as st
 # --------------------------------------------------
 
 BASE_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE_DIR / "src"))
+
+from ecowatch.database import initialise_database
+from ecowatch.importer import import_csv
+
 DB_PATH = BASE_DIR / "database" / "ecowatch.sqlite"
 
 st.set_page_config(
@@ -19,17 +25,40 @@ st.set_page_config(
     layout="wide",
 )
 
-
 # --------------------------------------------------
 # DATABASE
 # --------------------------------------------------
 
+def ensure_database():
+    if DB_PATH.exists():
+        return
+
+    initialise_database()
+
+    csv_files = [
+        BASE_DIR / "data" / "raw" / "tree_observations.csv",
+        BASE_DIR / "data" / "raw" / "synthetic_demo_observations.csv",
+    ]
+
+    for csv_path in csv_files:
+        if not csv_path.is_file():
+            raise FileNotFoundError(
+                f"Required demonstration data not found: {csv_path}"
+            )
+
+        result = import_csv(csv_path)
+
+        print(
+            f"Imported {result['imported']} records from "
+            f"{csv_path.name}; rejected {len(result['rejected'])}."
+        )
+
+
+ensure_database()
+
+
 @st.cache_data
 def load_observations():
-    if not DB_PATH.exists():
-        st.error(f"Database not found: {DB_PATH}")
-        st.stop()
-
     with sqlite3.connect(DB_PATH) as conn:
         data = pd.read_sql_query(
             """
@@ -48,7 +77,6 @@ def load_observations():
 
 
 df = load_observations()
-
 
 # --------------------------------------------------
 # HEADER
